@@ -7,7 +7,7 @@
 
 ---
 
-##  About Me
+##  Hello World About Me
 
 **Experienced Data Scientist, Business & Financial Analytics Expert** with multiple years driving data-driven decision making across Fortune 500 organizations including **IBM**, **Capgemini**, **CSC**, and **Intuit**. Recently completed MS in Business Statistics & Financial Analytics (4.00 GPA) with specialization in financial analytics, quantum computing, and generative AI.
 
